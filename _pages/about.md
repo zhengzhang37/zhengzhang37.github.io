@@ -25,6 +25,8 @@ If you would like to discuss research or a possible collaboration, please [email
 # News
 {: #news}
 
+- *2026.05*: Our preprint on multi-agent decision making with LLMs is on [arXiv](https://arxiv.org/abs/2605.06028).
+- *2026.04*: Our preprint on fatigue-aware learning to defer (FALCON) is on [arXiv](https://arxiv.org/abs/2604.00904).
 - *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
 - *2024.09*: Our paper on learning to complement and to defer to multiple users (LECODU) appeared at **ECCV 2024**.
 - *2023.07*: I started my PhD at the University of Surrey.
@@ -66,6 +68,16 @@ If you would like to discuss research or a possible collaboration, please [email
 
 - [Learning to Complement with Multiple Humans](https://doi.org/10.1016/j.patcog.2025.112376), **Zheng Zhang**, Cuong Nguyen, Kevin Wells, Thanh-Toan Do, Gustavo Carneiro, **Pattern Recognition** \| [arXiv](https://arxiv.org/abs/2311.13172)
 
+## Preprints
+
+- [Multi-agent Decision Making: A Blackwell's Informativeness Approach](https://arxiv.org/abs/2605.06028), **Zheng Zhang**, Cuong C. Nguyen, Kevin Wells, Gustavo Carneiro, **arXiv 2026**
+- [Fatigue-Aware Learning to Defer via Constrained Optimisation](https://arxiv.org/abs/2604.00904), **Zheng Zhang**, Cuong C. Nguyen, David Rosewarne, Kevin Wells, Gustavo Carneiro, **arXiv 2026**
+
+## Medical Imaging
+
+- [2D to 3D MR Image Super-Resolution Using Cross-Contrast Guidance](https://doi.org/10.1007/978-3-032-05573-6_3), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Xinyu Song, Yuehua Li, **SASHIMI 2025 (MICCAI Workshop)**
+- 7T-like T1-weighted and TOF MRI Synthesis from 3T MRI with Multi-contrast Complementary Deep Learning, **Zheng Zhang**, Zechen Zhou, Lei Xiang, Kelei He, Zhiqing Zhu, Xingang Wang, Zhiming Zeng, Hongqin Liang, Chen Liu, **MLMI 2024 (MICCAI Workshop)**
+
 ## Weather and Remote Sensing
 
 - [A Multiscale Dual Attention Network for the Automatic Classification of Polar Sea Ice and Open Water Based on Sentinel-1 SAR Images](https://doi.org/10.1109/JSTARS.2024.3354912), **Zheng Zhang**, Guangbo Deng, Chuyao Luo, Xutao Li, Yunming Ye, Di Xian, **IEEE JSTARS 2024** \| [Dataset](https://zenodo.org/records/7260842)
@@ -79,6 +91,11 @@ If you would like to discuss research or a possible collaboration, please [email
 - *2023.07 - present*, PhD, CVSSP, University of Surrey, UK
 - *2020.09 - 2023.01*, Master in Computer Science, Harbin Institute of Technology, Shenzhen, China
 - *2016.09 - 2020.06*, Bachelor in Computer Science, Jilin University, Changchun, China
+
+# Experience
+{: #experience}
+
+- *2023.01 - 2025.12*, Research Intern (part-time, remote), [Subtle Medical Inc.](https://subtlemedical.com), USA. I worked on deep learning for MRI enhancement and Alzheimer's disease classification.
 
 # Awards
 {: #awards}
