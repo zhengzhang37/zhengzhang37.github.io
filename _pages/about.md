@@ -157,7 +157,7 @@ If you would like to discuss research or a possible collaboration, please [email
 # Experience
 {: #experience}
 
-- *2023.01 - 2025.12*, Research Intern (part-time, remote), [Subtle Medical Inc.](https://subtlemedical.com), USA. I worked on deep learning for MRI enhancement and Alzheimer's disease classification.
+- *2023.01 - present*, Research Intern (part-time, remote), [Subtle Medical Inc.](https://subtlemedical.com), USA. I work on deep learning for MRI enhancement and Alzheimer's disease classification.
 
 # Awards
 {: #awards}
