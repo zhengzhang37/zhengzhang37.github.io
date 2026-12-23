@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Lorem ipsum"
-description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
+title                    : "Zheng Zhang"
+description              : "Human-AI cooperation, learning to defer, and reliable decision making."
 repository               : "zhengzhang37/zheng.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zheng Zhang"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "University of Surrey"
+  bio              : "PhD Student, CVSSP, University of Surrey"
   location         : "Guildford, Surrey, UK"
   employer         :
   pubmed           : 
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "zhengzhang37"
   google_plus      :
   keybase          :
   instagram        :

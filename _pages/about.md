@@ -8,51 +8,94 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am a final-year PhD student at the [Centre for Vision, Speech and Signal Processing (CVSSP)](https://www.surrey.ac.uk/centre-vision-speech-signal-processing), University of Surrey, supervised by Prof. Gustavo Carneiro, Prof. Kevin Wells and Dr. Cuong Nguyen. Before that, I received my master's degree from Harbin Institute of Technology, Shenzhen, where I worked with Prof. Yunming Ye on precipitation nowcasting and remote sensing.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+My research is about how people and AI systems can make decisions together. I study when a model should decide on its own, when it should hand a case to a human expert, and how to combine the two when both have something to add. Much of this work is motivated by medical image analysis, where expert time is limited and mistakes are costly.
 
+My current interests include:
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **Learning to defer and to complement** with multiple human experts
+- **Sequential decision making** with constrained reinforcement learning, where human performance changes over time
+- **Multi-agent LLM systems** and how to aggregate their decisions
 
-# 📝 Publications 
+If you would like to discuss research or a possible collaboration, please [email me](mailto:{{ site.author.email }}).
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+# News
+{: #news}
+
+- *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
+- *2024.09*: Our paper on learning to complement and to defer to multiple users (LECODU) appeared at **ECCV 2024**.
+- *2023.07*: I started my PhD at the University of Surrey.
+
+# Publications
+{: #publications}
+
+<sup>\*</sup> denotes equal contribution. A full list is on [Google Scholar]({{ site.author.googlescholar }}).
+
+## Human-AI Cooperation
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/cl2dc.png' alt="Overview of the CL2DC method" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+[Coverage-Constrained Human-AI Cooperation with Multiple Experts](https://ojs.aaai.org/index.php/AAAI/article/download/38866/42828)
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+**Zheng Zhang**, Cuong Nguyen, Kevin Wells, Thanh-Toan Do, David Rosewarne, Gustavo Carneiro
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+[**arXiv**](https://arxiv.org/abs/2411.11976) \| [**Code**](https://github.com/zhengzhang37/CL2DC)
+
+- CL2DC lets the AI decide alone, defer to a specific expert, or combine its prediction with that expert's. A coverage constraint controls how often experts are needed.
+
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/lecodu.png' alt="Overview of the LECODU method" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+[Learning to Complement and to Defer to Multiple Users](https://link.springer.com/chapter/10.1007/978-3-031-72992-8_9)
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+**Zheng Zhang**, Wenjie Ai, Kevin Wells, David Rosewarne, Thanh-Toan Do, Gustavo Carneiro
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+[**arXiv**](https://arxiv.org/abs/2407.07003) \| [**Code**](https://github.com/zhengzhang37/LECODU)
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+- LECODU brings learning to defer and learning to complement into one model, and also estimates how many users should take part in each decision.
+
+</div>
+</div>
+
+- [Learning to Complement with Multiple Humans](https://doi.org/10.1016/j.patcog.2025.112376), **Zheng Zhang**, Cuong Nguyen, Kevin Wells, Thanh-Toan Do, Gustavo Carneiro, **Pattern Recognition** \| [arXiv](https://arxiv.org/abs/2311.13172)
+
+## Weather and Remote Sensing
+
+- [A Multiscale Dual Attention Network for the Automatic Classification of Polar Sea Ice and Open Water Based on Sentinel-1 SAR Images](https://doi.org/10.1109/JSTARS.2024.3354912), **Zheng Zhang**, Guangbo Deng, Chuyao Luo, Xutao Li, Yunming Ye, Di Xian, **IEEE JSTARS 2024** \| [Dataset](https://zenodo.org/records/7260842)
+- A Practical Online Incremental Learning Framework for Precipitation Nowcasting, Chuyao Luo, **Zheng Zhang**, Shanshan Feng, Yunming Ye, Xutao Li, **IEEE TGRS 2024**
+- [Multi-task Framework of Precipitation Nowcasting](https://doi.org/10.1049/cit2.12184), **Zheng Zhang**, Chuyao Luo, Baoquan Zhang, Hao Jiang, Bowen Zhang, **CAAI Transactions on Intelligence Technology 2023**
+- [RAP-Net: Region Attention Predictive Network for Precipitation Nowcasting](https://doi.org/10.5194/gmd-15-5407-2022), **Zheng Zhang**<sup>\*</sup>, Chuyao Luo<sup>\*</sup>, Shanshan Feng, Rui Ye, Yunming Ye, Xutao Li, **Geoscientific Model Development 2022**
+
+# Education
+{: #education}
+
+- *2023.07 - present*, PhD, CVSSP, University of Surrey, UK
+- *2020.09 - 2023.01*, Master in Computer Science, Harbin Institute of Technology, Shenzhen, China
+- *2016.09 - 2020.06*, Bachelor in Computer Science, Jilin University, Changchun, China
+
+# Awards
+{: #awards}
+
+- *2023 - 2027*, FEPS PhD Scholarship, University of Surrey
+- *2020 - 2022*, Second-class Scholarship, Harbin Institute of Technology
+- *2020*, Academic Technology Award, Jilin University
+
+# Teaching and Service
+{: #teaching-and-service}
+
+**Teaching assistant**, University of Surrey
+
+- EEEM066 Fundamentals of Machine Learning, 2024 - 2025
+- EEEM071 Advanced Topics in Computer Vision and Deep Learning, 2024 and 2026
+
+**Reviewer**
+
+- Conferences: NeurIPS, ICML, CVPR, AAAI, KDD, MICCAI, ICASSP
+- Journal: Artificial Intelligence Review

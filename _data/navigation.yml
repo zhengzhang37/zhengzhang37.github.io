@@ -1,22 +1,17 @@
-# main links links
+# main links
+# Plain anchors work both at the domain root and under a project path.
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
   - title: "News"
-    url: "/#-news"
+    url: "#news"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "#publications"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "Education"
+    url: "#education"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Awards"
+    url: "#awards"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "Teaching and Service"
+    url: "#teaching-and-service"
