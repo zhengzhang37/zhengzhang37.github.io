@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a final-year PhD student at the [Centre for Vision, Speech and Signal Processing (CVSSP)](https://www.surrey.ac.uk/centre-vision-speech-signal-processing), University of Surrey, supervised by Prof. Gustavo Carneiro, Prof. Kevin Wells and Dr. Cuong Nguyen. Before that, I received my master's degree from Harbin Institute of Technology, Shenzhen, where I worked with Prof. Yunming Ye on precipitation nowcasting and remote sensing.
+I am a final-year PhD student at the [Centre for Vision, Speech and Signal Processing (CVSSP)](https://www.surrey.ac.uk/centre-vision-speech-signal-processing), University of Surrey, supervised by [Prof. Gustavo Carneiro](https://www.surrey.ac.uk/people/gustavo-carneiro), [Prof. Kevin Wells](https://www.surrey.ac.uk/people/kevin-wells) and [Dr. Cuong Nguyen](https://www.surrey.ac.uk/people/cuong-nguyen). Before that, I received my master's degree from Harbin Institute of Technology, Shenzhen, where I worked with [Prof. Yunming Ye](https://homepage.hit.edu.cn/yeyunming) on precipitation nowcasting and remote sensing.
 
 In February 2027, I will join the Probabilistic Machine Learning group at [Aalto University](https://www.aalto.fi/en) and [ELLIS Institute Finland](https://www.ellisinstitute.fi) as a postdoctoral researcher.
 
@@ -87,7 +87,19 @@ If you would like to discuss research or a possible collaboration, please [email
 </div>
 </div>
 
-- [Fairness-Aware Human-AI Decision Support for Mammography Under Reader Capacity Constraints](https://doi.org/10.1016/j.ejrai.2026.100140), David M. Rosewarne<sup>\*</sup>, **Zheng Zhang**<sup>\*</sup>, Milad Masroor<sup>\*</sup>, Catherine M. Jones, Patrick Brennan, Mark Halling-Brown, Cuong Nguyen, Tahir Hassan, Kevin Wells, Helen Frazer, Thanh-Toan Do, Gustavo Carneiro, **European Journal of Radiology Artificial Intelligence 2026**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EJR AI 2026</div><img src='images/mammography.png' alt="Overview of PecMan for mammography" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Fairness-Aware Human-AI Decision Support for Mammography Under Reader Capacity Constraints](https://doi.org/10.1016/j.ejrai.2026.100140)
+
+David M. Rosewarne<sup>\*</sup>, **Zheng Zhang**<sup>\*</sup>, Milad Masroor<sup>\*</sup>, Catherine M. Jones, Patrick Brennan, Mark Halling-Brown, Cuong Nguyen, Tahir Hassan, Kevin Wells, Helen Frazer, Thanh-Toan Do, Gustavo Carneiro
+
+*European Journal of Radiology Artificial Intelligence*
+
+- We apply PecMan to more than 200,000 screening mammograms and study how AI and readers can share cases fairly when reader time is limited.
+
+</div>
+</div>
 
 ## Preprints
 
