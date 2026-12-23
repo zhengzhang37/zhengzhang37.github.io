@@ -30,13 +30,16 @@ If you would like to discuss research or a possible collaboration, please [email
 - *2026.11*: Our paper on fairness-aware human-AI decision support for mammography was published in **European Journal of Radiology Artificial Intelligence**.
 - *2026.10*: Our paper on one-step MRI super-resolution (DRIFT) appeared at the **MICCAI 2026** SASHIMI workshop.
 - *2026.08*: Our paper on MRI enhancement for Alzheimer's disease classification was published in **JMRI**.
+- *2026.05*: Our abstract, ["2D to 3D MR Image Super-Resolution using Cross-Contrast Guidance"](https://echo.ismrm.org/abstracts/view/d2211ab5-502e-46ae-a84e-f1b83a403e0f), was presented at **ISMRM 2026**.
 - *2026.05*: Our preprint on multi-agent decision making with LLMs is on [arXiv](https://arxiv.org/abs/2605.06028).
 - *2026.04*: Our preprint on fairness-aware human-AI cooperation (PecMan) is on [arXiv](https://arxiv.org/abs/2604.26991).
 - *2026.04*: Our preprint on fatigue-aware learning to defer (FALCON) is on [arXiv](https://arxiv.org/abs/2604.00904).
-- *2026.03*: Our abstract, "AI-driven MRI Pre-Processing Boosts Deep Learning Accuracy for Alzheimer's Disease Staging", was presented at **ECR 2026**.
+- *2026.03*: Two abstracts, "AI-driven MRI Pre-Processing Boosts Deep Learning Accuracy for Alzheimer's Disease Staging" and "UK public attitudes to medical AI emerging from the PecMan AI mammography project", were presented at **ECR 2026**.
 - *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
 - *2025.05*: Our abstract, ["Multi-Contrast MR Imaging Acceleration: Transform 2D Low-Resolution into High-Resolution 3D Images with Auxiliary Contrast in 3D Acquisition"](https://archive.ismrm.org/2025/2638.html), was presented at **ISMRM 2025**.
+- *2024.12*: Our abstract, ["3D MR Image Super Resolution using Auxiliary 3D MR Image with Distinct Contrast Weighting"](https://subtlemedical.com/rsna-2024/), was presented as an oral at **RSNA 2024**.
 - *2024.09*: Our paper on learning to complement and to defer to multiple users (LECODU) appeared at **ECCV 2024**.
+- *2024.05*: Our abstract, "Synthesized 7T MPRAGE and TOF from 3T MRI with Multi-contrast Complementary Deep Learning", was presented at **ASNR 2024**.
 - *2023.07*: I started my PhD at the University of Surrey.
 
 # Publications
