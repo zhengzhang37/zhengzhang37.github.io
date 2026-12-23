@@ -12,6 +12,8 @@ redirect_from:
 
 I am a final-year PhD student at the [Centre for Vision, Speech and Signal Processing (CVSSP)](https://www.surrey.ac.uk/centre-vision-speech-signal-processing), University of Surrey, supervised by Prof. Gustavo Carneiro, Prof. Kevin Wells and Dr. Cuong Nguyen. Before that, I received my master's degree from Harbin Institute of Technology, Shenzhen, where I worked with Prof. Yunming Ye on precipitation nowcasting and remote sensing.
 
+In February 2027, I will join the Probabilistic Machine Learning group at [Aalto University](https://www.aalto.fi/en) and [ELLIS Institute Finland](https://www.ellisinstitute.fi) as a postdoctoral researcher.
+
 My research is about how people and AI systems can make decisions together. I study when a model should decide on its own, when it should hand a case to a human expert, and how to combine the two when both have something to add. Much of this work is motivated by medical image analysis, where expert time is limited and mistakes are costly.
 
 My current interests include:
@@ -25,6 +27,7 @@ If you would like to discuss research or a possible collaboration, please [email
 # News
 {: #news}
 
+- *2026.12*: I will join **Aalto University** and **ELLIS Institute Finland** as a postdoctoral researcher in February 2027.
 - *2026.05*: Our preprint on multi-agent decision making with LLMs is on [arXiv](https://arxiv.org/abs/2605.06028).
 - *2026.04*: Our preprint on fatigue-aware learning to defer (FALCON) is on [arXiv](https://arxiv.org/abs/2604.00904).
 - *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
