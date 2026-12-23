@@ -107,3 +107,15 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Headings have an invisible scroll offset above them that would cover this. */
+.news-more {
+    position: relative;
+    z-index: 1;
+}
+.news-more summary {
+    display: list-item;
+    cursor: pointer;
+    color: #224b8d;
+    margin: .5em 0;
+}
