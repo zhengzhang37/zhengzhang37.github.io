@@ -28,9 +28,11 @@ If you would like to discuss research or a possible collaboration, please [email
 {: #news}
 
 - *2026.12*: I will join **Aalto University** and **ELLIS Institute Finland** as a postdoctoral researcher in February 2027.
+- *2026.11*: Our paper on fairness-aware human-AI decision support for mammography was published in **European Journal of Radiology Artificial Intelligence**.
 - *2026.10*: Our paper on one-step MRI super-resolution (DRIFT) appeared at the **MICCAI 2026** SASHIMI workshop.
 - *2026.08*: Our paper on MRI enhancement for Alzheimer's disease classification was published in **JMRI**.
 - *2026.05*: Our preprint on multi-agent decision making with LLMs is on [arXiv](https://arxiv.org/abs/2605.06028).
+- *2026.04*: Our preprint on fairness-aware human-AI cooperation (PecMan) is on [arXiv](https://arxiv.org/abs/2604.26991).
 - *2026.04*: Our preprint on fatigue-aware learning to defer (FALCON) is on [arXiv](https://arxiv.org/abs/2604.00904).
 - *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
 - *2024.09*: Our paper on learning to complement and to defer to multiple users (LECODU) appeared at **ECCV 2024**.
@@ -85,6 +87,8 @@ If you would like to discuss research or a possible collaboration, please [email
 </div>
 </div>
 
+- [Fairness-Aware Human-AI Decision Support for Mammography Under Reader Capacity Constraints](https://doi.org/10.1016/j.ejrai.2026.100140), David M. Rosewarne<sup>\*</sup>, **Zheng Zhang**<sup>\*</sup>, Milad Masroor<sup>\*</sup>, Catherine M. Jones, Patrick Brennan, Mark Halling-Brown, Cuong Nguyen, Tahir Hassan, Kevin Wells, Helen Frazer, Thanh-Toan Do, Gustavo Carneiro, **European Journal of Radiology Artificial Intelligence 2026**
+
 ## Preprints
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ma-pop.png' alt="Overview of the posterior pooling approach" width="100%"></div></div>
@@ -115,17 +119,31 @@ If you would like to discuss research or a possible collaboration, please [email
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/pecman.png' alt="Overview of the PecMan framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[People-Centred Medical Image Analysis via Fairness-Aware Human-AI Cooperation](https://arxiv.org/abs/2604.26991)
+
+**Zheng Zhang**, Milad Masroor, Cuong Nguyen, Tahir Hassan, Yuanhong Chen, David Rosewarne, Kevin Wells, Thanh-Toan Do, Gustavo Carneiro
+
+[**arXiv**](https://arxiv.org/abs/2604.26991)
+
+- PecMan brings fairness into human-AI cooperation. It chooses between subgroup-specific models and clinicians for each case, and does not need patient attributes at test time.
+
+</div>
+</div>
+
 ## Medical Imaging
 
 - [Deep Learning-Based Enhancement of Already Diagnostic-Quality MRI for Alzheimer's Disease Classification: Effects on Model Performance and Training Data Requirements](https://doi.org/10.1002/jmri.70507), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Ajit Shankaranarayanan, Enhao Gong, Greg Zaharchuk, **Journal of Magnetic Resonance Imaging 2026**
 - [DRIFT: Dual-Distillation Reference-Free One-Step Image Flow for Brain MRI Through-Plane Super-Resolution](https://papers.miccai.org/miccai-2026-sat/SASHIMI_004.html), **Zheng Zhang**, Zechen Zhou, **SASHIMI 2026 (MICCAI Workshop)**
 - [2D to 3D MR Image Super-Resolution Using Cross-Contrast Guidance](https://doi.org/10.1007/978-3-032-05573-6_3), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Xinyu Song, Yuehua Li, **SASHIMI 2025 (MICCAI Workshop)**
-- 7T-like T1-weighted and TOF MRI Synthesis from 3T MRI with Multi-contrast Complementary Deep Learning, **Zheng Zhang**, Zechen Zhou, Lei Xiang, Kelei He, Zhiqing Zhu, Xingang Wang, Zhiming Zeng, Hongqin Liang, Chen Liu, **MLMI 2024 (MICCAI Workshop)**
+- [7T-Like T1-Weighted and TOF MRI Synthesis from 3T MRI with Multi-contrast Complementary Deep Learning](https://doi.org/10.1007/978-3-031-73284-3_20), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Kelei He, Zhiqing Zhu, Xingang Wang, Zhiming Zeng, Hongqin Liang, Chen Liu, **MLMI 2024 (MICCAI Workshop)**
 
 ## Weather and Remote Sensing
 
 - [A Multiscale Dual Attention Network for the Automatic Classification of Polar Sea Ice and Open Water Based on Sentinel-1 SAR Images](https://doi.org/10.1109/JSTARS.2024.3354912), **Zheng Zhang**, Guangbo Deng, Chuyao Luo, Xutao Li, Yunming Ye, Di Xian, **IEEE JSTARS 2024** \| [Dataset](https://zenodo.org/records/7260842)
-- A Practical Online Incremental Learning Framework for Precipitation Nowcasting, Chuyao Luo, **Zheng Zhang**, Shanshan Feng, Yunming Ye, Xutao Li, **IEEE TGRS 2024**
+- [A Practical Online Incremental Learning Framework for Precipitation Nowcasting](https://doi.org/10.1109/TGRS.2023.3330303), Chuyao Luo, **Zheng Zhang**, Huiwei Lin, Baoquan Zhang, Xutao Li, Tingting Zhang, Yunming Ye, **IEEE TGRS 2024**
 - [Multi-task Framework of Precipitation Nowcasting](https://doi.org/10.1049/cit2.12184), **Zheng Zhang**, Chuyao Luo, Baoquan Zhang, Hao Jiang, Bowen Zhang, **CAAI Transactions on Intelligence Technology 2023**
 - [RAP-Net: Region Attention Predictive Network for Precipitation Nowcasting](https://doi.org/10.5194/gmd-15-5407-2022), **Zheng Zhang**<sup>\*</sup>, Chuyao Luo<sup>\*</sup>, Shanshan Feng, Rui Ye, Yunming Ye, Xutao Li, **Geoscientific Model Development 2022**
 
