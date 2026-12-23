@@ -28,6 +28,8 @@ If you would like to discuss research or a possible collaboration, please [email
 {: #news}
 
 - *2026.12*: I will join **Aalto University** and **ELLIS Institute Finland** as a postdoctoral researcher in February 2027.
+- *2026.10*: Our paper on one-step MRI super-resolution (DRIFT) appeared at the **MICCAI 2026** SASHIMI workshop.
+- *2026.08*: Our paper on MRI enhancement for Alzheimer's disease classification was published in **JMRI**.
 - *2026.05*: Our preprint on multi-agent decision making with LLMs is on [arXiv](https://arxiv.org/abs/2605.06028).
 - *2026.04*: Our preprint on fatigue-aware learning to defer (FALCON) is on [arXiv](https://arxiv.org/abs/2604.00904).
 - *2026.01*: Our paper on coverage-constrained human-AI cooperation (CL2DC) appeared at **AAAI 2026**.
@@ -69,15 +71,54 @@ If you would like to discuss research or a possible collaboration, please [email
 </div>
 </div>
 
-- [Learning to Complement with Multiple Humans](https://doi.org/10.1016/j.patcog.2025.112376), **Zheng Zhang**, Cuong Nguyen, Kevin Wells, Thanh-Toan Do, Gustavo Carneiro, **Pattern Recognition** \| [arXiv](https://arxiv.org/abs/2311.13172)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition</div><img src='images/lecomh.png' alt="Overview of the LECOMH method" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Learning to Complement with Multiple Humans](https://doi.org/10.1016/j.patcog.2025.112376)
+
+**Zheng Zhang**, Cuong Nguyen, Kevin Wells, Thanh-Toan Do, Gustavo Carneiro
+
+[**arXiv**](https://arxiv.org/abs/2311.13172)
+
+- LECOMH learns from multiple noisy labels, without clean ones, and decides how many experts should work with the AI on each image.
+
+</div>
+</div>
 
 ## Preprints
 
-- [Multi-agent Decision Making: A Blackwell's Informativeness Approach](https://arxiv.org/abs/2605.06028), **Zheng Zhang**, Cuong C. Nguyen, Kevin Wells, Gustavo Carneiro, **arXiv 2026**
-- [Fatigue-Aware Learning to Defer via Constrained Optimisation](https://arxiv.org/abs/2604.00904), **Zheng Zhang**, Cuong C. Nguyen, David Rosewarne, Kevin Wells, Gustavo Carneiro, **arXiv 2026**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ma-pop.png' alt="Overview of the posterior pooling approach" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Multi-agent Decision Making: A Blackwell's Informativeness Approach](https://arxiv.org/abs/2605.06028)
+
+**Zheng Zhang**, Cuong C. Nguyen, Kevin Wells, Gustavo Carneiro
+
+[**arXiv**](https://arxiv.org/abs/2605.06028)
+
+- We use Blackwell's informativeness framework to compare ways of combining several LLMs, and pool their posteriors to reach a joint answer.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/falcon.png' alt="Overview of the FALCON workflow" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Fatigue-Aware Learning to Defer via Constrained Optimisation](https://arxiv.org/abs/2604.00904)
+
+**Zheng Zhang**, Cuong C. Nguyen, David Rosewarne, Kevin Wells, Gustavo Carneiro
+
+[**arXiv**](https://arxiv.org/abs/2604.00904) \| [**Code**](https://github.com/zhengzhang37/FALCON)
+
+- FALCON takes human fatigue into account when deciding whether to defer. It treats deferral as a constrained Markov decision process that tracks workload over time.
+
+</div>
+</div>
 
 ## Medical Imaging
 
+- [Deep Learning-Based Enhancement of Already Diagnostic-Quality MRI for Alzheimer's Disease Classification: Effects on Model Performance and Training Data Requirements](https://doi.org/10.1002/jmri.70507), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Ajit Shankaranarayanan, Enhao Gong, Greg Zaharchuk, **Journal of Magnetic Resonance Imaging 2026**
+- [DRIFT: Dual-Distillation Reference-Free One-Step Image Flow for Brain MRI Through-Plane Super-Resolution](https://papers.miccai.org/miccai-2026-sat/SASHIMI_004.html), **Zheng Zhang**, Zechen Zhou, **SASHIMI 2026 (MICCAI Workshop)**
 - [2D to 3D MR Image Super-Resolution Using Cross-Contrast Guidance](https://doi.org/10.1007/978-3-032-05573-6_3), **Zheng Zhang**, Zechen Zhou, Lei Xiang, Xinyu Song, Yuehua Li, **SASHIMI 2025 (MICCAI Workshop)**
 - 7T-like T1-weighted and TOF MRI Synthesis from 3T MRI with Multi-contrast Complementary Deep Learning, **Zheng Zhang**, Zechen Zhou, Lei Xiang, Kelei He, Zhiqing Zhu, Xingang Wang, Zhiming Zeng, Hongqin Liang, Chen Liu, **MLMI 2024 (MICCAI Workshop)**
 
