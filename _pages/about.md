@@ -11,16 +11,15 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 I am a final-year PhD student at the [Centre for Vision, Speech and Signal Processing (CVSSP)](https://www.surrey.ac.uk/centre-vision-speech-signal-processing), University of Surrey, supervised by [Prof. Gustavo Carneiro](https://www.surrey.ac.uk/people/gustavo-carneiro), [Prof. Kevin Wells](https://www.surrey.ac.uk/people/kevin-wells) and [Dr. Cuong Nguyen](https://www.surrey.ac.uk/people/cuong-nguyen). Before that, I received my master's degree from Harbin Institute of Technology, Shenzhen, where I worked with [Prof. Yunming Ye](https://homepage.hit.edu.cn/yeyunming) on precipitation nowcasting and remote sensing.
-
 In February 2027, I will join the Probabilistic Machine Learning group at [Aalto University](https://www.aalto.fi/en) and [ELLIS Institute Finland](https://www.ellisinstitute.fi) as a postdoctoral researcher.
 
-My research is about how people and AI systems can make decisions together. I study when a model should decide on its own, when it should hand a case to a human expert, and how to combine the two when both have something to add. Much of this work is motivated by medical image analysis, where expert time is limited and mistakes are costly.
+My research focuses on **collaborative AI** to build machine-learning systems that reason about and adapt to the people with whom they interact. My longer-term goal is to develop collaborative AI systems that infer latent properties of their human partners, adapt their interaction strategies accordingly, and remain robust across diverse, behaviourally plausible human populations.
 
 My current interests include:
 
-- **Learning to defer and to complement** with multiple human experts
-- **Sequential decision making** with constrained reinforcement learning, where human performance changes over time
-- **Multi-agent LLM systems** and how to aggregate their decisions
+- **Human-AI Cooperation** with multiple human experts
+- **Sequential decision making** with dynamic human performance
+- **Multi-agent LLM systems** for decision aggregation
 
 If you would like to discuss research or a possible collaboration, please [email me](mailto:{{ site.author.email }}).
 
@@ -169,7 +168,7 @@ David M. Rosewarne<sup>\*</sup>, **Zheng Zhang**<sup>\*</sup>, Milad Masroor<sup
 # Experience
 {: #experience}
 
-- *2023.01 - present*, Research Intern (part-time, remote), [Subtle Medical Inc.](https://subtlemedical.com), USA. I work on deep learning for MRI enhancement and Alzheimer's disease classification.
+- *2023.01 - present*, Research Intern, [Subtle Medical Inc.](https://subtlemedical.com), USA. I work on deep learning for MRI enhancement and Alzheimer's disease classification.
 
 # Awards
 {: #awards}
@@ -189,4 +188,4 @@ David M. Rosewarne<sup>\*</sup>, **Zheng Zhang**<sup>\*</sup>, Milad Masroor<sup
 **Reviewer**
 
 - Conferences: NeurIPS, ICML, CVPR, AAAI, KDD, MICCAI, ICASSP
-- Journal: Artificial Intelligence Review
+- Journal: Artificial Intelligence Review, Pattern Recognition
